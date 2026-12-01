@@ -1,0 +1,21 @@
+{
+  "description": "n8n AI workflows: AI automation recipes with step-by-step build guides for n8n, Make, Zapier and Activepieces. Email triage, lead enrichment, content repurposing, ticket routing, invoice extraction, prompts and JSON schemas.",
+  "topics": [
+    "n8n",
+    "n8n-workflows",
+    "n8n-ai-workflows",
+    "ai-automation",
+    "workflow-automation",
+    "llm",
+    "no-code",
+    "low-code",
+    "zapier",
+    "make",
+    "activepieces",
+    "email-automation",
+    "lead-enrichment",
+    "ai-agents",
+    "prompt-engineering"
+  ],
+  "pages": true
+}
